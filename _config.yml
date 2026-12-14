@@ -14,7 +14,7 @@ enableToc: true
 # Comment
 comment:
     # livere: MTAyMC81MDk5NC8yNzQ3Ng  # https://www.livere.com
-    disqus: leopard
+    # disqus: leopard  # 已移除：Disqus 自带「Also on ...」推荐模块会显示无关内容，见 _includes/comments.html
     # uyan: 2143225  # 有言id,登录有言官网申请
 
 # Social
