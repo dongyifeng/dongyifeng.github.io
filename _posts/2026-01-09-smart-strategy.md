@@ -5,15 +5,15 @@ no_word_count: true
 reward: true 
 copyright: true 
 categories: 
-- 广告
+- 广告系统
 tags:
-- 广告
+- 广告系统
 typora-root-url: ../../dongyifeng.github.io
 ---
 
 
 
-# 广告系统中的在线策略引擎设计
+# 广告在线策略引擎设计
 
 ​	在广告投放平台（ADX）的核心链路中，<font color=blut>**流量精细化管控**</font>是保障广告请求稳定性、提升资源利用率的关键环节。本文将围绕 ADX 系统中 <font color=tomato size=4.5>**`adx-smart-strategy` **</font>模块的设计思路展开，结合新增的「SDK/API 流量混合控制策略」，详解基于策略模式的广告流量动态管控方案。
 
@@ -517,5 +517,4 @@ private boolean allowByTrafficMix(AdRefDto adRefDto, ApiContext apiContext) {
 - 优化限流器算法，支持更精细化的流量管控（如基于滑动窗口的 QPS 限制）。
 
 <font color=tomato size=4.5>**`adx-smart-strategy` **</font>通过策略模式构建了灵活、高性能的广告流量管控框架，既满足了当前 SDK/API 流量混合控制、QPS 限制等诉求，也为后续策略扩展提供了标准化的实现路径，是 Adx 系统流量治理的核心基石。
-
 
