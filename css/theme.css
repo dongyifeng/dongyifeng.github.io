@@ -586,12 +586,14 @@ body.site-page {
 
 .post table {
   display: block;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
   margin: 1.4em 0;
   overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: 7px;
   border-spacing: 0;
+  background: #fff;
   color: #394651;
   font-size: .88em;
   line-height: 1.65;
@@ -603,16 +605,32 @@ body.site-page {
 .post tbody td,
 .post td:last-child {
   min-width: 88px;
-  padding: 9px 13px;
+  padding: 10px 14px;
   border: 0;
+  border-right: 1px solid #e9edf0;
   border-bottom: 1px solid var(--line);
   text-align: left;
+  vertical-align: top;
+}
+
+.post th:last-child,
+.post td:last-child {
+  border-right: 0;
 }
 
 .post th {
-  background: #f2f5f7;
-  color: #354651;
+  background: #edf2f5;
+  color: #293b48;
   font-weight: 650;
+  white-space: nowrap;
+}
+
+.post tbody tr:nth-child(even) td {
+  background: #fafbfc;
+}
+
+.post tbody tr:hover td {
+  background: #f1f6f8;
 }
 
 .post tr:last-child td {
