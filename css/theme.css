@@ -5,7 +5,7 @@
   --subtle: #87929d;
   --line: #e5e9ed;
   --paper: #ffffff;
-  --canvas: #f7f8fa;
+  --canvas: #f3f6fa;
   --accent: #315e72;
   --accent-soft: #edf3f6;
 }
@@ -25,7 +25,7 @@ body {
 body.site-page {
   background: var(--canvas);
   color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
   font-size: 15px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
@@ -394,11 +394,29 @@ body.site-page {
 .post-container--single {
   max-width: 790px;
   margin: 0 auto;
-  padding: clamp(25px, 4.5vw, 46px);
+  padding: 36px 24px 42px;
   border: 1px solid #e7edf4;
   border-radius: 15px;
   background: #fff;
   box-shadow: 0 10px 38px rgba(28, 54, 91, .065);
+}
+
+.post-cover {
+  margin: -36px -24px 27px;
+  overflow: hidden;
+  border-radius: 14px 14px 0 0;
+  background: linear-gradient(145deg, #fbfdff, #f1f6ff);
+}
+
+.post-cover img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .post-header {
@@ -410,9 +428,9 @@ body.site-page {
 .post-header > .eyebrow {
   margin-bottom: 9px;
   color: #7a8799;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: .14em;
+  letter-spacing: .15em;
   text-transform: uppercase;
 }
 
@@ -420,10 +438,10 @@ body.site-page {
 .post-header .post-title {
   margin: 0 0 14px;
   color: #142b4c;
-  font-size: clamp(27px, 3.1vw, 32px);
+  font-size: clamp(25px, 3vw, 29px);
   font-weight: 800;
-  letter-spacing: -.02em;
-  line-height: 1.4;
+  letter-spacing: .01em;
+  line-height: 1.38;
 }
 
 .post-meta {
@@ -951,8 +969,13 @@ body.site-page {
   }
 
   .post-container--single {
-    padding: 20px 17px;
+    padding: 24px 16px 30px;
     border-radius: 12px;
+  }
+
+  .post-cover {
+    margin: -24px -16px 23px;
+    border-radius: 11px 11px 0 0;
   }
 
   .post {
