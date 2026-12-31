@@ -2,24 +2,20 @@
 layout: default
 ---
 
-<head>
-  <link rel="stylesheet" href="{{ "/css/post.css" | prepend: site.baseurl }}">
-</head>
-
 <article class="post-container post-container--single" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="eyebrow">技术文章</p>
+    <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
     <div class="post-meta">
-      <img src="/images/calendar.png" width="20px"/> 
-      <time datetime="{{page.date | date: date_to_xmlschema}}" itemprop="datePublished" class="post-meta__date date">{{page.date | date: "%F"}}</time>  
-
-      <span id="busuanzi_container_page_pv"> | 阅读：<span id="busuanzi_value_page_pv"></span>次</span>
-    </p>
+      <time datetime="{{ page.date | date: date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%Y.%m.%d" }}</time>
+      {% assign post_category = page.categories | first %}
+      {% if post_category %}<span class="article-card__category">{{ post_category }}</span>{% endif %}
+      <span id="busuanzi_container_page_pv" class="post-meta__views">阅读 <span id="busuanzi_value_page_pv"></span></span>
     </div>
   </header>
 
   {% if site.enableToc %}
-    <h2 class="post-title">目录</h2>
+    <h2 class="toc-title">目录</h2>
     {% include toc.html html=content %}
   {% endif %}
 
